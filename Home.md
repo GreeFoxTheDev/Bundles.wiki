@@ -5,5 +5,5 @@
 
 ## How to use one?
 - Grab the bundle using left click and right click on an item / Grab the item using left click and right click on the bundle
-- More info: https://minecraft.fandom.com/wiki/Bundle
-- Support me by downloading it on [Modrinth](https://modrinth.com/plugin/bundles), Spigot and Paper Hangar!
+- More info: [Minecraft wiki](https://minecraft.fandom.com/wiki/Bundle)
+- Support me by downloading it on [Modrinth](https://modrinth.com/plugin/bundles), [Spigot](https://www.spigotmc.org/resources/bundles.109783/) and [Paper Hangar](https://hangar.papermc.io/GreeFox/Bundles)!
